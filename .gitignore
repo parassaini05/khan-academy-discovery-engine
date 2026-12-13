@@ -54,3 +54,6 @@ desktop.ini
 scratch/
 test_*.py
 .vercel/
+
+.vercel
+.env*
