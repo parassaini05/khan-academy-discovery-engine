@@ -220,6 +220,6 @@ In mobile-first environments and developing economies where students rely on low
 
 ## 5. Accessing the Discovery Dossier
 
-* **Interactive Dossier Web View:** [http://127.0.0.1:8000/report](http://127.0.0.1:8000/report)
-* **Live Review Explorer & Database:** [http://127.0.0.1:8000](http://127.0.0.1:8000)
-* **Raw Markdown Source:** [`d:/Khan Academy - Portfolio/docs/reports/khan_academy_product_discovery_report.md`](file:///d:/Khan%20Academy%20-%20Portfolio/docs/reports/khan_academy_product_discovery_report.md)
+* **Interactive Dossier Web View:** [Jump to Full Dossier](#full-dossier)
+* **Live Review Explorer & Database:** [Jump to 707-Review Explorer](#explorer)
+* **Raw Markdown API:** [`/api/v1/discovery/report-raw`](/api/v1/discovery/report-raw)

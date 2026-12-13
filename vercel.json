@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "outputDirectory": "public",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://khan-academy-discovery-engine-production.up.railway.app/api/:path*"
+    },
+    {
+      "source": "/health",
+      "destination": "https://khan-academy-discovery-engine-production.up.railway.app/health"
+    }
+  ]
+}

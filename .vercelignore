@@ -1,0 +1,17 @@
+# Ignore backend-only Python code, datasets, and local artifacts when deploying static frontend to Vercel
+src/
+data/
+docs/
+tests/
+credentials/
+requirements.txt
+railway.json
+.python-version
+.env
+.env.example
+README.md
+.git/
+__pycache__/
+*.py
+*.pyc
+*.sqlite

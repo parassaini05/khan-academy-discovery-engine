@@ -19,6 +19,7 @@ import sqlite3
 import time
 from typing import Dict, Any, List, Optional
 from fastapi import FastAPI, HTTPException, Query, status
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import HTMLResponse, PlainTextResponse, JSONResponse
 from pydantic import BaseModel
 import markdown
@@ -32,6 +33,14 @@ app = FastAPI(
     title="Khan Academy AI Discovery Engine & Intelligence Platform",
     description="Unified Product Discovery & Learner Intelligence Platform",
     version="3.0.0"
+)
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=False,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 DB_PATH = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../../data/discovery_database.sqlite"))
@@ -1532,4 +1541,5 @@ def unified_discovery_platform():
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run("main:app", host="0.0.0.0", port=8000, reload=False)
+    port = int(os.environ.get("PORT", 8000))
+    uvicorn.run("src.services.diagnostic_api.main:app", host="0.0.0.0", port=port, reload=False)
