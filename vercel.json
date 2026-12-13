@@ -5,11 +5,11 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://khan-academy-discovery-engine-production.up.railway.app/api/:path*"
+      "destination": "https://api-production-51f01610.up.railway.app/api/:path*"
     },
     {
       "source": "/health",
-      "destination": "https://khan-academy-discovery-engine-production.up.railway.app/health"
+      "destination": "https://api-production-51f01610.up.railway.app/health"
     }
   ]
 }
